@@ -9,4 +9,18 @@ abstract class Vehicle {
         this.basePricePerDay = basePricePerDay;
     }
 
+    public String getVehicleId(){return vehicleId;}
+    public String getModel(){return model;}
+    public double getBasePricePerDay(){return basePricePerDay;}
+    public void setBasePricePerDay(double basePricePerDay){
+        if(basePricePerDay>=0){
+            this.basePricePerDay = basePricePerDay;
+        }else{
+            System.out.println("Price cannot be negative!");
+            this.basePricePerDay = 0;
+        }
+    }
+
+
+
 }
