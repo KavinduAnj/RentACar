@@ -20,8 +20,8 @@ abstract class Vehicle {
             this.basePricePerDay = 0;
         }
     }
-    public double calculateTotalCost(int days){
-        return this.basePricePerDay*days;
+    public double calculateRentalCost(int days) {
+        return this.basePricePerDay * days;
     }
 
 
